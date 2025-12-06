@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feminine Shakthi - Women Empowerment Platform</title>
+    <meta name="description" content="A platform designed of the women, for the women, by the women. Connect with skilled women workers, find work, and earn from home." />
+    <meta name="author" content="Feminine Shakthi" />
+    <meta name="keywords" content="women empowerment, work from home, skills, tailoring, cooking, handicrafts, India" />
+
+    <meta property="og:title" content="Feminine Shakthi - Women Empowerment Platform" />
+    <meta property="og:description" content="Empowering Women, One Task at a Time. Find work, showcase skills, and earn from home." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Feminine Shakthi - Women Empowerment Platform" />
+    <meta name="twitter:description" content="Empowering Women, One Task at a Time" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <link rel="canonical" href="https://feminineshakthi.com" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Fallback preview when opening the file directly (file://) or when dev server is not running -->
+    <script>
+      // After a short delay, if the root is still empty, show a static preview and instructions.
+      (function() {
+        function makePreview() {
+          const root = document.getElementById('root');
+          if (!root) return;
+          if (root.children.length > 0) return; // app already mounted
+
+          root.innerHTML = `
+            <div style="font-family: Arial, sans-serif; padding:40px; max-width:900px; margin:0 auto; color:#111">
+              <h1 style="margin-bottom:8px">Feminine Shakthi — Static Preview</h1>
+              <p style="color:#444; margin-top:0">You're viewing a static preview because the app's dev server or build is not available. To run the full interactive app, follow the instructions below.</p>
+
+              <section style="display:flex; gap:16px; flex-wrap:wrap; margin-top:24px">
+                <div style="flex:1; min-width:260px; background:#fff; border-radius:12px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,0.06)">
+                  <h3 style="margin:0 0 8px">Sample Task</h3>
+                  <p style="margin:0 0 12px; color:#666">Blouse Stitching Required — Traditional embroidery work for wedding.</p>
+                  <div style="display:flex; justify-content:space-between; align-items:center">
+                    <strong style="color:#111">₹400 - ₹600</strong>
+                    <span style="font-size:12px; color:#888">2.3 km away</span>
+                  </div>
+                </div>
+
+                <div style="flex:1; min-width:260px; background:#fff; border-radius:12px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,0.06)">
+                  <h3 style="margin:0 0 8px">Sample User</h3>
+                  <p style="margin:0 0 12px; color:#666">Priya Sharma — Tailor & Cook — Rating: 4.8</p>
+                  <div style="display:flex; gap:8px">
+                    <button style="padding:8px 12px; border-radius:8px; border:1px solid #e5e7eb; background:#fff">View Profile</button>
+                    <button style="padding:8px 12px; border-radius:8px; background:#f97316; color:#fff; border:none">Take Work</button>
+                  </div>
+                </div>
+              </section>
+
+              <section style="margin-top:28px; background:#f9fafb; padding:14px; border-radius:8px">
+                <h4 style="margin:0 0 8px">How to run the full app</h4>
+                <ol style="margin:0 0 0 18px; color:#444">
+                  <li>Open a terminal in the project root.</li>
+                  <li>Start the backend (optional): <code>cd server; npm install; npm start</code></li>
+                  <li>Start the frontend dev server: <code>npm install; npm run dev</code></li>
+                  <li>Open the local URL printed by Vite (e.g. <code>http://localhost:5173</code>).</li>
+                </ol>
+                <p style="margin-top:8px; color:#666">If you'd like, you can also ask me to start and test the servers for you.</p>
+              </section>
+            </div>
+          `;
+        }
+
+        // Wait briefly to allow module script to run if available
+        setTimeout(makePreview, 300);
+      })();
+    </script>
+  </body>
+</html>
